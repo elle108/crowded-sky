@@ -11,7 +11,8 @@ Files in this folder:
 | `design-spec.md` | This spec |
 | `reference_chart.py` | A working Altair version of this spec (needs Altair 5.4 or newer). Tested with fake data; the filters, timeline, and event highlight were all checked in a browser. Payton, use it as a starting point or ignore it. |
 | `spec-mockup.png` | The layout drawn with **fake data**. Do not use it in the paper or the slides. |
-
+| `final_chart` | Builds on reference_chart.py and outputs the final visualization. |
+| `crowded-sky.html` | The complete visualization in an html file. |
 ---
 
 ## 1. What the chart has to do
